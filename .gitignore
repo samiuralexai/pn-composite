@@ -1,0 +1,8 @@
+node_modules
+dist
+.claude
+*.local
+.env*
+before-speed
+cinematic-design
+previous-design
